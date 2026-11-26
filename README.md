@@ -14,7 +14,7 @@ Site de um estúdio de produção de vídeo e motion design, com um painel onde 
 
 ## Stack
 
-Vite, React 18, TypeScript, Tailwind CSS, shadcn/ui e Supabase (Postgres, Storage e Auth). Deploy na Vercel. A base do projeto começou no Lovable.
+Vite, React 18, TypeScript, Tailwind CSS, shadcn/ui e Supabase (Postgres, Storage e Auth). Deploy na Vercel.
 
 ## Rodar localmente
 

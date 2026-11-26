@@ -1,3 +1,3 @@
 -- No-op.
--- The no-email panel uses a technical authenticated user created in Lovable Cloud SQL editor.
+-- The no-email panel uses a technical authenticated user created in the Supabase SQL editor.
 -- Keeping database writes behind the existing authenticated RLS policies is safer than opening anon writes.
