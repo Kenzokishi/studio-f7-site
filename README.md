@@ -2,6 +2,8 @@
 
 Site de um estúdio de produção de vídeo e motion design, com um painel onde o próprio cliente troca os trabalhos do portfólio, as marcas atendidas e a foto do "Quem somos", sem precisar de programador.
 
+**[Ver o portfólio do estúdio](https://kenzokishi.github.io/studio-f7-site/)** · página estática publicada pela branch `gh-pages`. O painel com Supabase deste código precisa das chaves do projeto do cliente, por isso não tem demo pública.
+
 <img src="docs/desktop.jpg" alt="Primeira dobra do site do Studio F7" width="100%">
 
 <p align="center"><img src="docs/mobile.jpg" alt="Site do Studio F7 no celular" width="300"></p>
